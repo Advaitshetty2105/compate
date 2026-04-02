@@ -1,4 +1,4 @@
-Here's a clean comparison table between the two:
+
 
 | Feature / Aspect | VisionCore Lab Monitor (Doc 1) | Ghost Energy / VisionCore (Doc 2) |
 |---|---|---|
@@ -43,4 +43,3 @@ Here's a clean comparison table between the two:
 | **Complexity** | Low — good for learning | High — production-grade platform |
 | **Overall verdict** | Clean, minimal, easy to deploy | Feature-complete enterprise monitoring system |
 
-Doc 2 wins on almost every capability dimension. Doc 1 wins on simplicity, portability, and being easier to understand or self-host without any cloud dependency.
